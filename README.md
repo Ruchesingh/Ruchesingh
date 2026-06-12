@@ -12,7 +12,7 @@ I'm a passionate Computer Engineering student who enjoys building software solut
 * 🌱 Currently learning Django, REST APIs, and Software Development
 * 💡 Interested in Web Development and Backend Development
 * 🤝 Open to collaborating on open-source and student projects
-* 📫 Reach me at: [your-email@example.com](mailto:your-email@example.com)
+* 📫 Reach me at:ruchisingh7915@gmail.com
 
 ---
 
