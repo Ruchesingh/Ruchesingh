@@ -1,4 +1,4 @@
-# Hi there 👋, I'm Ruchi Singh
+# Hi there 👋, I'm Ruchee Singh
 
 ### 💻 Computer Engineering Student | Python Developer | Web Developer
 
@@ -86,6 +86,12 @@ A Python-based word guessing game with interactive gameplay.
 * Secure a Software Developer Internship
 
 ---
+
+📫 Connect With Me
+GitHub: https://github.com/Ruchesingh
+LinkedIn: www.linkedin.com/in/ruchee-singh
+
+
 
 ### ✨ "Code, Learn, Build, Repeat."
 
